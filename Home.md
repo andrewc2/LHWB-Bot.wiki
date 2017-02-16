@@ -10,3 +10,6 @@ Change Log:
 - Users must be in Red to queue songs.
 - !current displays the Song Title, Album, and Album Art.
 - Recent play are now tracked on http://redbot.tay.rocks/recent.php
+
+#1.0
+- Bot updated to use latest version of discord.io
