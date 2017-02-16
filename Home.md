@@ -1,0 +1,12 @@
+Change Log:
+
+#1.0.2
+- Recent plays are now pulled from the database which feeds http://redbot.tay.rocks/recent.php
+- Recent plays have been stylized using embeds.
+
+#1.0.1
+- Commands only work in #bots except for mods who can use them anywhere.
+- Fuzzy Search was re-added to fix minor typos, it has also had the sensitivity reduced to avoid suspect corrections
+- Users must be in Red to queue songs.
+- !current displays the Song Title, Album, and Album Art.
+- Recent play are now tracked on http://redbot.tay.rocks/recent.php
