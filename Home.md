@@ -3,6 +3,7 @@ Change Log:
 #1.0.2
 - Recent plays are now pulled from the database which feeds http://redbot.tay.rocks/recent.php
 - Recent plays have been stylized using embeds.
+- Queue listing now uses stylized embeds.
 
 #1.0.1
 - Commands only work in #bots except for mods who can use them anywhere.
