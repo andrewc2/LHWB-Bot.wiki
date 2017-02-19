@@ -4,6 +4,7 @@ Change Log:
 - Recent plays are now pulled from the database which feeds http://redbot.tay.rocks/recent.php
 - Recent plays have been stylized using embeds.
 - Queue listing now uses stylized embeds.
+- Disconnects call stream.stopAudioFile(); to ensure the steam is closed. (will be updated to stream.stop() soon)
 
 #1.0.1
 - Commands only work in #bots except for mods who can use them anywhere.
