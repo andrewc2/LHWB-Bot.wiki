@@ -5,7 +5,7 @@ Change Log:
 - Recent plays have been stylized using embeds.
 - Queue listing now uses stylized embeds.
 - ~~Disconnects call stream.stopAudioFile(); to ensure the steam is closed. (will be updated to stream.stop() soon)~~
-- Due to bugs in the discord.io library calling stopAudioFile() after a disconnect causes crashes, updated to instead not automatically play music again after the first launch, bot seems to continue playing music upon reconnecting to discord.
+    - Due to bugs in the discord.io library calling stopAudioFile() after a disconnect causes crashes, updated to instead not automatically play music again after the first launch, bot seems to continue playing music upon reconnecting to discord.
 
 #1.0.1
 - Commands only work in #bots except for mods who can use them anywhere.
