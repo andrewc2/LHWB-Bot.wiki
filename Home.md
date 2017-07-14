@@ -1,5 +1,10 @@
 Change Log:
 
+#1.0.3
+- Added restart command to coincide with switching to using PM2 for auto-restart after crashes
+- Added version command to keep track of what version the bot is running
+- Minor bug fixes
+
 #1.0.2
 - Recent plays are now pulled from the database which feeds http://redbot.tay.rocks/recent.php
 - Recent plays have been stylized using embeds.
