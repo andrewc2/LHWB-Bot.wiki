@@ -1,4 +1,5 @@
 Change Log:
+
 #1.0.3.1 (local server changes no code changes)
 - Migrated the server from LA to Buffalo in order to match our local discord region
 - changed links to lhwb instead of redbot
