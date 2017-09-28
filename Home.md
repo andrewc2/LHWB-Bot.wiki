@@ -1,4 +1,10 @@
 Change Log:
+#1.0.3.1 (local server changes no code changes)
+- Migrated the server from LA to Buffalo in order to match our local discord region
+- changed links to lhwb instead of redbot
+- updated server
+- enabled LetsEncrypt and the domain now uses https!
+- Minor bug fixes
 
 #1.0.3
 - Added restart command to coincide with switching to using PM2 for auto-restart after crashes
