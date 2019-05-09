@@ -1,4 +1,22 @@
 Change Log:
+#1.1.0rw
+- Most non-music features have been rewritten using discord.js and are show in the rewrite branch
+(new features since d.io bot depreciated)
+- Oof debt counter
+- LastFM features: !lfm user / clear / search user / set user
+- !lhelp now points to the homepage with command list
+- !livestream points to our web player for Taylor streams
+- !countdown calculates time remaining to important Taylor related things
+- !wtyn - welcomes new users to the Taylor discord
+- !ss - now depreciated used to display the last x number of secret songs from rep Tour
+- !repss - DM's full list of reputation Stadium Tour secret songs
+- !repsetlist - full reputation setlist
+- !repguests - full reputation guest list
+- !debut/taylorswift/beautifuleyes/fearless/speaknow/red/1989/reputation moved from Taylorbot to LWHB.
+- return of table flipping
+- new disconnect logging
+
+-- No major updates are being made to the Discord.io code.
 
 #1.0.3.1 (local server changes no code changes)
 - Migrated the server from LA to Buffalo in order to match our local discord region
