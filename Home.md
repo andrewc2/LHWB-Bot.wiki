@@ -1,4 +1,69 @@
 Change Log:
+
+## uRW.2021.08.16 0.2.1a
+- Fixed queue bug
+
+## uRW.2021.08.16 0.2.0a
+
+- Updated using D.JS v13, and the new DiscordJS/Voice system for better reliability
+- Works in threads
+- Works in stage channels
+- Red tracklist updated to Taylor's Version
+- Fixed typos in some embeds
+- Lping is now out of beta!
+- Lping now uses buttons to confirm before sending a ping
+- Lping now shows how to join the pinglist when it is sent out
+- Pause and Resume is now useable by moderators
+- Commands can be disabled by moderators per channel
+- dcfix has been removed, as it is no longer necessary
+- rejoin added to return the bot to the default voice channel
+
+## uRW.2021.04.20 0.1.5
+
+- Beta: lping added for pinglists. Use !lping list to see what\'s available, and !lhelp lping.
+- 10s cooldown added to !wtny
+- Countdown accessible from !taysoon
+- Known bug: stops playing music after certain disconnects, ask reputation role holder to restart.
+
+## uRW.2021.01.17 0.1.3a
+
+- Rewritten using discord.js audio by username13.
+- Now using modular framework.
+- Countdown is now database driven, and handles countdown ending now.
+- gif command uses DB now.
+- Built in help system for commands in this bot.
+- Better overall user permissions, and user feedback.
+- Bot should handle voice disconnects properly.
+- Bot allows edit's of commands for 10 seconds.
+- Accepts commands with an @mention instead of prefix.
+- Playcount has been archived, this bot starts with a 0 playcount for all songs. In a future update you'll be able to access this information.
+- request command added, for submitting feature requests, song requests, and gif requests.
+- Using !q to show the current or lack of queue should work without being in the voice chat.
+- All features are now moved over, and the old bot has been sunset.
+
+## RW2020.09.02b #music
+
+- Bot will confirm a song file exists before playing (thanks Donran) and log missing files to be fixed
+- Added better user feedback for commands in the music bot
+- iAndrewC can now pause/resume music playback, overtime others may be able to do this as well.
+- Still looking into better disconnect handling
+
+## RW2020.06.07c #utility
+- Queue restricted to #bots, (reprole and higher in #speakless)
+- removed tableflip
+- added !clearqueue/!cq to quickly empty full queue (limited to reprole and higher)
+- updated commands to rich embeds
+- cleaned up logging
+- !1989guests will now DM you all the guests from the 1989 World Tour
+- !1989Setlist will provide the setlist for 1989 World Tour
+- !1989ss will provide the non-semi regular Secret Songs from 1989 World Tour
+
+## RW2018.06.14
+
+- Blast from the past: redbot's original gifs are back - !gif
+- See the WetPatootie's OOF Debt Count in real time - !debtcounter
+- All your favorite albums are displayed via !taylorswift, !fearless, !speaknow, !red, !1989, !reputation
+
 ## 1.1.0rw
 - Most non-music features have been rewritten using discord.js and are show in the rewrite branch
 (new features since d.io bot depreciated)
