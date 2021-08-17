@@ -22,24 +22,44 @@ Change Log:
 
 - Beta: lping added for pinglists. Use !lping list to see what\'s available, and !lhelp lping.
 - 10s cooldown added to !wtny
+
+## uRW.2021.04.07 0.1.4a
+
 - Countdown accessible from !taysoon
+- ask to be added to chase gang
 - Known bug: stops playing music after certain disconnects, ask reputation role holder to restart.
+
+## uRW.2021.03.14 0.1.4a
+
+- Countdown now shows minutes for start/end times.
 
 ## uRW.2021.01.17 0.1.3a
 
+- All features are now moved over, and the old bot has been sunset.
+
+## uRW.2021.01.16 0.1.2a
+
+- gif command uses DB now, and is in new bot.
+- request command added, for submitting feature requests, song requests, and gif requests.
+- All albums track list commands are in the new bot: (debut, beautifuleyes, fearless, speaknow, red, 1989, reputation, lover, folklore, evermore)
+- All tour commands are in the new bot: (redguests, redsetlist, 1989ss, 1989guests, 1989setlist, repss, repguests, repsetlist)
+
+## uRW.2021.01.10 0.1.1a
+
+- Using !q to show the current or lack of queue should work without being in the voice chat.
+
+## uRW.2021.01.09 0.1.0a
+
 - Rewritten using discord.js audio by username13.
 - Now using modular framework.
+- Queue, DeQueue, ClearQueue, Current, Recent, Skip, Tracks, Pause, Resume, and Countdown all running in this bot. Other commands will be moved over as time allows.
 - Countdown is now database driven, and handles countdown ending now.
-- gif command uses DB now.
 - Built in help system for commands in this bot.
 - Better overall user permissions, and user feedback.
 - Bot should handle voice disconnects properly.
 - Bot allows edit's of commands for 10 seconds.
 - Accepts commands with an @mention instead of prefix.
 - Playcount has been archived, this bot starts with a 0 playcount for all songs. In a future update you'll be able to access this information.
-- request command added, for submitting feature requests, song requests, and gif requests.
-- Using !q to show the current or lack of queue should work without being in the voice chat.
-- All features are now moved over, and the old bot has been sunset.
 
 ## RW2020.09.02b #music
 
