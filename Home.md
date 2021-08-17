@@ -68,15 +68,57 @@ Change Log:
 - iAndrewC can now pause/resume music playback, overtime others may be able to do this as well.
 - Still looking into better disconnect handling
 
+## RW2020.07.16b #music
+
+- Added !toggleskip to allow iAndrewC to disable skipping when necessary
+
 ## RW2020.06.07c #utility
-- Queue restricted to #bots, (reprole and higher in #speakless)
-- removed tableflip
+
 - added !clearqueue/!cq to quickly empty full queue (limited to reprole and higher)
 - updated commands to rich embeds
 - cleaned up logging
 - !1989guests will now DM you all the guests from the 1989 World Tour
 - !1989Setlist will provide the setlist for 1989 World Tour
 - !1989ss will provide the non-semi regular Secret Songs from 1989 World Tour
+
+## RW2020.04.22a #utility
+
+- Queue restricted to #bots, and reprole in #speakless,
+- removed tableflip
+- Cleaned up stream command
+- updated countdown
+- minor bug fixes
+
+## RW2020.03.15a #utility
+
+- !q allowed from #Speakless now
+- Sub Mods role now has same power as normal mods
+- minor bug fixes
+
+## RW2019.12.09a #utility
+
+- updated countdown
+
+## RW2019.10.24a #utility
+
+- added musicbot database features
+
+## RW2019.08.20d #utility
+
+- updated !countdown to include livestream
+- added 1m cooldown to !countdown, this is why we can't have nice things
+- Lover tracklist is now complete
+
+## RW2019.02.24a #utility
+
+- added LastFM ability using !lfm
+- updated !livestream with https links (SSL fixed!)
+
+## RW2018.11.25a #utility
+
+- rep Tour specific items have been updated
+- !repSS, !repGuests, !repSetlist.
+- These are no longer channel limited.
 
 ## RW2018.06.14
 
