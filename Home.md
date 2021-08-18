@@ -17,6 +17,7 @@ Change Log:
 - Commands can be disabled by moderators per channel
 - dcfix has been removed, as it is no longer necessary
 - rejoin added to return the bot to the default voice channel
+- Currently playing song is no longer shown on the bot's activity, due to API changes.
 
 ## uRW.2021.04.20 0.1.5
 
