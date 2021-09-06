@@ -1,5 +1,16 @@
 Change Log:
 
+## uRW.2021.09.TBA 0.3.0a - SoonTM
+- Bot can join more than one voice server
+- Bot can play different songs in each voice server
+- New Acronym/Alias system for songs with long names
+- All new music database with better organization, and easier use
+- Added artist information to database
+- Primary artist toggle allows only that artist to auto play in a server
+- Songs can now be marked as Not Queueable, in addition to no auto play
+- Permissions system is database driven and properly equipped for multi-server interactions
+- Queue Album works properly now, still limited to mods only.
+
 ## uRW.2021.08.16 0.2.1a
 - Fixed queue bug
 
