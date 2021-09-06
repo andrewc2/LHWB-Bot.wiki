@@ -2,6 +2,8 @@
 - !stage command to move to stage channel and automatically have the bot give itself speaker
 - update sqlite or change to mysql 
 - force queue mb
+- permission commands
+- more settings toggles mb
 
 ## uRW.2021.09.TBA 0.3.0 - SoonTM
 - Bot can join more than one voice server
