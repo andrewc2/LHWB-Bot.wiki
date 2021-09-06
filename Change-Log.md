@@ -6,6 +6,7 @@
 - more settings toggles mb
 - figure out mobile datatables template
 - update website to use new database tables for track listing and recently played
+- google analytics for LHWB.dev site
 
 ## uRW.2021.09.TBA 0.3.0 - SoonTM
 - Bot can join more than one voice server
