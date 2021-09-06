@@ -1,6 +1,6 @@
 Change Log:
 
-## uRW.2021.09.TBA 0.3.0a - SoonTM
+## uRW.2021.09.TBA 0.3.0 - SoonTM
 - Bot can join more than one voice server
 - Bot can play different songs in each voice server
 - New Acronym/Alias system for songs with long names
