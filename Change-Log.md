@@ -8,6 +8,7 @@
 - update website to use new database tables for track listing and recently played
 - google analytics for LHWB.dev site
 - show a songs alias's on trackinfo?
+- add song alias via bot command
 
 ## uRW.2021.09.TBA 0.3.0 - SoonTM
 - Bot can join more than one voice server
