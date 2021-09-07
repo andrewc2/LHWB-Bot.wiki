@@ -10,7 +10,7 @@
 - show a songs alias's on trackinfo?
 - add song alias via bot command
 
-## uRW.2021.09.TBA 0.3.0 - SoonTM
+## uRW.2021.09.07 0.3.0
 - Bot can join more than one voice server
 - Bot can play different songs in each voice server
 - New Acronym/Alias system for songs with long names
