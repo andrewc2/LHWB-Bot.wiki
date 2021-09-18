@@ -31,6 +31,7 @@
 ## uRW.2021.08.16 0.2.0a
 
 - Updated using D.JS v13, and the new DiscordJS/Voice system for better reliability
+- This also fixes the random disconnect issues
 - Works in threads
 - Works in stage channels
 - Red tracklist updated to Taylor's Version
