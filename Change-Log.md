@@ -1,14 +1,18 @@
-## uRW TBA 0.4.0 - ToDo
+## uRW RoadMap
 - !stage command to move to stage channel and automatically have the bot give itself speaker
 - update sqlite or change to mysql 
 - force queue mb
-- permission commands
 - more settings toggles mb
 - figure out mobile datatables template
-- update website to use new database tables for track listing and recently played
-- google analytics for LHWB.dev site
 - show a songs alias's on trackinfo?
 - add song alias via bot command
+
+## uRW.2021.09.18 0.4.0
+- Added trusted permission, and spam channel add/remove commands
+- Added confirmation buttons to clearqueue
+- More albums are available for full queueing by mods
+- Added !albumlist / !queueablealbums to show the albums which are enabled for full queueing
+- Updated LHWB.dev website to use new database setup, and added metadata for pretty embeds
 
 ## uRW.2021.09.07 0.3.0
 - Bot can join more than one voice server
