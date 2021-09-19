@@ -13,6 +13,7 @@
 - More albums are available for full queueing by mods
 - Added !albumlist / !queueablealbums to show the albums which are enabled for full queueing
 - Updated LHWB.dev website to use new database setup, and added metadata for pretty embeds
+- !recent now has the guild ID passed with the link to provide the correct recent list on the website
 
 ## uRW.2021.09.07 0.3.0
 - Bot can join more than one voice server
