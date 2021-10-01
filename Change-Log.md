@@ -7,6 +7,9 @@
 - show a songs alias's on trackinfo?
 - add song alias via bot command
 
+## uRW.2021.09.30 0.4.1
+- Added member leave listener, bot will alert that a member has already left within 5 minutes
+
 ## uRW.2021.09.18 0.4.0
 - Added trusted permission, and spam channel add/remove commands
 - Added confirmation buttons to clearqueue
