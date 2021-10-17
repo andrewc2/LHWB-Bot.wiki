@@ -7,6 +7,10 @@
 - show a songs alias's on trackinfo?
 - add song alias via bot command
 
+## uRW.2021.10.16 0.4.2
+- Added member join listener, bot will alert that a member has joined in one server because stickers are annoying
+- !stage command added back in just waiting for permissions in r/TS to use it
+
 ## uRW.2021.09.30 0.4.1
 - Added member leave listener, bot will alert that a member has already left within 5 minutes
 
