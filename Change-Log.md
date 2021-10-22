@@ -5,6 +5,7 @@
 - figure out mobile datatables template
 - show a songs alias's on trackinfo?
 - add song alias via bot command
+- Lping - allow pinging multiple lists at once, but strip duplicate names.
 
 ## uRW.2021.10.16 0.4.2
 - Added member join listener, bot will alert that a member has joined in one server because stickers are annoying
