@@ -7,6 +7,13 @@
 - add song alias via bot command
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 
+## uRW.2021.10.24 0.4.4
+- Fixed bug pause/resume used wrong permission
+- DeQueue - now requires the trusted role
+
+## uRW.2021.10.23 0.4.3
+- Fixed bug with bot presence no longer showing
+
 ## uRW.2021.10.16 0.4.2
 - Added member join listener, bot will alert that a member has joined in one server because stickers are annoying
 - !stage command to move to stage channel and automatically have the bot give itself speaker
