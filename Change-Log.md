@@ -7,6 +7,10 @@
 - add song alias via bot command
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 
+## uRW.2021.11.06 0.4.5
+- Red and Fearless now have buttons to switch between OG and Taylor's Version
+- Bug Fixes
+
 ## uRW.2021.10.24 0.4.4
 - Fixed bug pause/resume used wrong permission
 - DeQueue - now requires the trusted role
