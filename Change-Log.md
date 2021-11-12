@@ -6,6 +6,7 @@
 - show a songs alias's on trackinfo?
 - add song alias via bot command
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
+- Use Spotify API for acronyms
 
 ## uRW.2021.11.06 0.4.5
 - Red and Fearless now have buttons to switch between OG and Taylor's Version
