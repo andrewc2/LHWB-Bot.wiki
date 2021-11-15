@@ -8,6 +8,9 @@
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 - Use Spotify API for acronyms
 
+## uRW.2021.11.15 0.4.6
+- Countdown uses Timestamps now providing date/time info in your local timezone
+
 ## uRW.2021.11.06 0.4.5
 - Red and Fearless now have buttons to switch between OG and Taylor's Version
 - Bug Fixes
