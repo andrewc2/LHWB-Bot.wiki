@@ -8,6 +8,9 @@
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 - Use Spotify API for acronyms
 
+## uRW.2021.11.20 0.4.7
+- Store/Fearless/Red pagination is deleteable now
+
 ## uRW.2021.11.15 0.4.6
 - Countdown uses Timestamps now providing date/time info in your local timezone
 
