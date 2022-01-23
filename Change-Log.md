@@ -8,6 +8,15 @@
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 - Use Spotify API for acronyms
 
+## uRW.2022.01.23 0.5.0
+- New wtf command: randomly selects a !g wtf[#] and provides it (these can be submitted using request wtf [link]
+- New playcount command: Play count pulled from database for requested song
+- Updated lping to accept new show subcommand.
+- New lping show command: allows trusted users to view members of a ping list
+
+## uRW.2022.01.06 0.4.8
+- Fixed bug with lping when a ping list exceeded the character limit for the first time
+
 ## uRW.2021.11.20 0.4.7
 - Store/Fearless/Red pagination is deleteable now
 
