@@ -1,12 +1,12 @@
 ## uRW RoadMap
-- update sqlite or change to mysql 
-- force queue mb
-- more settings toggles mb
-- figure out mobile datatables template
-- show a songs alias's on trackinfo?
-- add song alias via bot command
+- Update sqlite or change to mysql 
+- Force queue mb
+- More settings toggles mb
+- Show a songs alias's on trackinfo?
+- Add song alias via bot command
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
-- Use Spotify API for acronyms
+- Use Spotify API for acronyms?
+- Why is lping slow sometimes?
 
 ## uRW.2022.01.23 0.5.0
 - New wtf command: randomly selects a !g wtf[#] and provides it (these can be submitted using request wtf [link]
