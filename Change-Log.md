@@ -8,6 +8,10 @@
 - Use Spotify API for acronyms?
 - Why is lping slow sometimes?
 
+## uRW.2022.04.13 0.5.1
+- Minor updates to Lping verbiage to help prevent accidental pings
+- Added pagination to countdown
+
 ## uRW.2022.01.23 0.5.0
 - New wtf command: randomly selects a !g wtf[#] and provides it (these can be submitted using request wtf [link]
 - New playcount command: Play count pulled from database for requested song
