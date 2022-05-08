@@ -8,9 +8,13 @@
 - Use Spotify API for acronyms?
 - Why is lping slow sometimes?
 
+## uRW.2022.05.07 0.6.2
+- Deployed tracklist stuff as slash commands
+- Deployed album stuff as slash commands
+- Updated all prefix commands to use new setAuthor() and setFooter() objects
+
 ## uRW.2022.05.02 0.6.0
 - Deployed Lping as a slash command
-- Updated all prefix Lping commands to use new setAuthor() and setFooter() objects
 - Fixed bug in 1989Guests due to embed formatting
 
 ## uRW.2022.04.13 0.5.1
