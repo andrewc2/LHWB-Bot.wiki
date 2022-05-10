@@ -8,6 +8,9 @@
 - Use Spotify API for acronyms?
 - Why is lping slow sometimes?
 
+## uRW.2022.05.10 0.6.3
+- Deployed all music commands as slash commands
+
 ## uRW.2022.05.07 0.6.2
 - Deployed tracklist stuff as slash commands
 - Deployed album stuff as slash commands
