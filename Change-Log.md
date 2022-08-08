@@ -1,5 +1,4 @@
 ## uRW RoadMap
-- Update sqlite or change to mysql 
 - Force queue for songs marked as npn-queueable
 - Do we need more settings toggles?
 - Show songs alias on trackinfo
