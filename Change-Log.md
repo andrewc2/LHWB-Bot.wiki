@@ -1,15 +1,15 @@
 ## uRW RoadMap
 - Update sqlite or change to mysql 
-- Force queue mb
-- More settings toggles mb
-- Show a songs alias's on trackinfo?
+- Force queue for songs marked as npn-queueable
+- Do we need more settings toggles?
+- Show songs alias on trackinfo
 - Add song alias via bot command
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 - Use Spotify API for acronyms?
-- Why is lping slow sometimes?
 
 ## uRW.2022.07.01 0.6.4
 - Lping has improved feedback when using the slash command version
+- Lping more reliable and able to provide a ping list faster now.
 
 ## uRW.2022.05.10 0.6.3
 - Deployed all music commands as slash commands
