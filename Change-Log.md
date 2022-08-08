@@ -1,5 +1,5 @@
 ## uRW RoadMap
-- Force queue for songs marked as npn-queueable
+- Force queue for songs marked as non-queueable
 - Do we need more settings toggles?
 - Show songs alias on trackinfo
 - Add song alias via bot command
