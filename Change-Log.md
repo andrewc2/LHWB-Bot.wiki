@@ -1,6 +1,7 @@
 ## uRW.2022.09.02 1.0.3
 - Added new /recent user command to view a the users own listening history, or another users listening history.
 - /recent was renamed to /recent server as a result
+- Added artist name to /queue add
 
 ## uRW.2022.09.02 1.0.2
 - Added listeners to auto open and close a text companion channel for a stage channel when events start and end
