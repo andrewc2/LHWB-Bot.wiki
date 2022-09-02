@@ -6,6 +6,26 @@
 - Lping - allow pinging multiple lists at once, but strip duplicate names.
 - Use Spotify API for acronyms?
 
+## uRW.2022.09.02 1.0.2
+- Added listeners to auto open and close a text companion channel for a stage channel when events start and end
+- Minor bug fixes
+
+## uRW.2022.08.26 1.0.1
+- Added Midnights album
+- Minor bug fixes
+
+## uRW.2022.08.23 1.0.0
+- Officially the 1.0.0 release!
+- Bot has been updated to the Discord.JS v14 branch
+- Fixed stage end bug
+- The song artist now shows on /queue list, and the /queue add autocomplete, and the recently played list
+- General - Deployed last.fm, tour info, wtny, wtf, gif, livestream, store, debtcounter, and version commands as slash commands
+- Mods - Deployed rejoin, stage, channel command management, trusted role, spam channel, and restart commands as slash commands
+- Owner - Deployed bot avatar, bot nickname, say, global command enable/disable, bot ban/unban, and command reload as slash commands
+- Due to major improvements made to /lping ping the prefix version has been removed in favor of the slash version, the other prefix commands remain for now
+- The following commands have been removed: taze, eyeroll, danc, taylorbowl
+- Other behind the scenes fixes
+
 ## uRW.2022.07.01 0.6.4
 - Lping has improved feedback when using the slash command version
 - Lping more reliable and able to provide a ping list faster now.
