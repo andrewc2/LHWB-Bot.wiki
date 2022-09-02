@@ -1,11 +1,3 @@
-## uRW RoadMap
-- Force queue for songs marked as non-queueable
-- Do we need more settings toggles?
-- Show songs alias on trackinfo
-- Add song alias via bot command
-- Lping - allow pinging multiple lists at once, but strip duplicate names.
-- Use Spotify API for acronyms?
-
 ## uRW.2022.09.02 1.0.2
 - Added listeners to auto open and close a text companion channel for a stage channel when events start and end
 - Minor bug fixes
