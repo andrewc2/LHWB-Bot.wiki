@@ -1,3 +1,7 @@
+## uRW.2022.09.06 1.0.4
+- Updated link to WTNY, gif now optimized and loads faster
+- LPing Ping now has join/drop buttons
+
 ## uRW.2022.09.02 1.0.3
 - Added new /recent user command to view a the users own listening history, or another users listening history.
 - /recent was renamed to /recent server as a result
