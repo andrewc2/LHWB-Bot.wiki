@@ -1,3 +1,6 @@
+## uRW.2022.10.03 1.1.0
+- Bot supports different primary artists in different servers
+
 ## uRW.2022.09.06 1.0.4
 - Updated link to WTNY, gif now optimized and loads faster
 - LPing Ping now has join/drop buttons
