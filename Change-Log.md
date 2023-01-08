@@ -1,3 +1,6 @@
+## uRW.2022.12.03 1.2.1
+- New Server [no code changes to bot]
+
 ## uRW.2022.11.12 1.2.0
 - Scrapes merch store for new items and automatically posts and pings designated channel, and people automatically.
 - Store command now can see up to 250 items from the store.
