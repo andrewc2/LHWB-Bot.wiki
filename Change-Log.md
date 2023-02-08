@@ -1,3 +1,6 @@
+## uRW.2023.02.06 1.3.0
+- Automatically sets role after 3 hours joined in one server.
+
 ## uRW.2022.12.03 1.2.1
 - New Server [no code changes to bot]
 
