@@ -1,6 +1,7 @@
 ## uRW.2023.03.31 1.4.0
 - Added more buttons to lping
 - Added Eras tour commands
+- Removed stage companion channel listeners
 
 ## uRW.2023.02.28 1.3.1
 - Fixed a bug with the autorole
