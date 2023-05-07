@@ -1,3 +1,8 @@
+## uRW.2023.05.06 1.5.0
+- Added Speak Now Taylor's Version
+- Fixed a bug in the autorole message check
+- Moved autorole's threshold to the config file
+
 ## uRW.2023.03.31 1.4.0
 - Added more buttons to lping
 - Added Eras tour commands
