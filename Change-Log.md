@@ -1,3 +1,14 @@
+## uRW.2023.11.24 1.6.0
+- Disabled autorole functionality
+- Refactored Merch Pings to better support more stores, fast / slow fetch, buy now, carts
+- Fixed bug in `lastfm search`
+- Prefix commands will be depreciated in the new year
+
+## uRW.2023.10.30 1.5.1
+- Added 1989 Taylor's Version, and updated the album command
+- Added Several Requested Remixes
+- Disabled autorole check
+
 ## uRW.2023.05.06 1.5.0
 - Added Speak Now Taylor's Version
 - Fixed a bug in the autorole message check
