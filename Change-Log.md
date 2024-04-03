@@ -10,6 +10,7 @@
 - /store has been removed due to improved merch pings feature depreciating it
 - Artist name has been added to any place it was missing (in theory)
 - Backend improvements
+- Migrated from CommonJS to ESM
 
 ## uRW.2023.11.24 1.6.0
 - Disabled autorole functionality
