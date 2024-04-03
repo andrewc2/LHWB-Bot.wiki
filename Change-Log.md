@@ -1,3 +1,16 @@
+## uRW.2024.04.03 2.0.0
+- Prefix commands have been removed, please use the slash command equivalents
+ - Prefix redirect commands will be available in the short term to get people used to the change.
+- Internal command disabling has been removed in favor of discords built in permissions
+- The oof counter / tracker for WetPatootie has been removed.
+- Improved pagination system
+- Pagination added to /queue album-list, and will be coming to /queue show soon
+- /tours eras secret-songs renamed to surprise-songs to reflect how the fandom now refers to these songs
+- Images now being moved to local storage due to instability of imgur links (not all complete but will be working towards updating all of them)
+- /store has been removed due to improved merch pings feature depreciating it
+- Artist name has been added to any place it was missing (in theory)
+- Backend improvements
+
 ## uRW.2023.11.24 1.6.0
 - Disabled autorole functionality
 - Refactored Merch Pings to better support more stores, fast / slow fetch, buy now, carts
