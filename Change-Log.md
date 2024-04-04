@@ -4,7 +4,7 @@
 - Internal command disabling has been removed in favor of discords built in permissions
 - The oof counter / tracker for WetPatootie has been removed.
 - Improved pagination system
-- Pagination added to /queue album-list, and will be coming to /queue show soon
+- Pagination added to /queue album-list, and /queue show
 - /tours eras secret-songs renamed to surprise-songs to reflect how the fandom now refers to these songs
 - Images now being moved to local storage due to instability of imgur links (not all complete but will be working towards updating all of them)
 - /store has been removed due to improved merch pings feature depreciating it
