@@ -1,3 +1,12 @@
+## uRW.2024.04.16 2.1.0
+- Support for user installation
+- Restart moved to owner only to handle the move to LHWB being a public bot
+- Music commands limited to voice servers
+- Track information now supports displaying information for current song
+
+## uRW.2024.04.03 2.0.1
+- Bug fixes
+
 ## uRW.2024.04.03 2.0.0
 - Prefix commands have been removed, please use the slash command equivalents
  - Prefix redirect commands will be available in the short term to get people used to the change.
