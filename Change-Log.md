@@ -2,7 +2,7 @@
 - New deployment system
 - New modular bot structure
   - Music, Merch, and Utility, are all separated.
-- Music and Merch transitioned to typescript
+- Music and Merch transitioned to TypeScript
 - Updated database structure
 - E2E Encryption for Music
 - Merch:
