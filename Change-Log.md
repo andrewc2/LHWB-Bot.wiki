@@ -1,14 +1,17 @@
 ## 2025.09.28-3.0.0
-- New modular bot structure
- - Music, Merch, and Utility
 - New deployment system
+- New modular bot structure
+  - Music, Merch, and Utility, are all separated.
 - Music and Merch transitioned to typescript
+- Updated database structure
 - E2E Encryption for Music
-- Merch
- - Mass ping prevention
- - Sent pings to multiple channels
-- PingList
- - `/lping show` now provides correct user count, no longer includes user list.
+- Merch:
+  - Mass ping prevention
+  - Sent pings to multiple channels
+- PingList:
+  - `/lping show` now provides correct user count, no longer includes user list.
+- Album command for The Life of a Showgirl
+- Moved The Eras Tour countdown to be `/Tour Schedule` to accommodate future tours.
 
 ## uRW.2024.04.16 2.1.0
 - Support for user installation
