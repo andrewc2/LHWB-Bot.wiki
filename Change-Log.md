@@ -1,3 +1,15 @@
+## 2025.09.28-3.0.0
+- New modular bot structure
+ - Music, Merch, and Utility
+- New deployment system
+- Music and Merch transitioned to typescript
+- E2E Encryption for Music
+- Merch
+ - Mass ping prevention
+ - Sent pings to multiple channels
+- PingList
+ - `/lping show` now provides correct user count, no longer includes user list.
+
 ## uRW.2024.04.16 2.1.0
 - Support for user installation
 - Restart moved to owner only to handle the move to LHWB being a public bot
